@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 4 - Form Validation & DOM Manipulation</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Simple Navigation -->
+  <nav class="navbar">
+    <a href="#home" class="nav-link active">Home</a>
+    <a href="#register" class="nav-link">Register</a>
+  </nav>
+
+  <!-- Home Section -->
+  <section id="home" class="page active">
+    <div class="container">
+      <h1>Welcome to Cognifyz</h1>
+      <p>This is a demo of advanced form validation and dynamic DOM manipulation.</p>
+      <button id="goToForm">Go to Registration</button>
+    </div>
+  </section>
+
+  <!-- Register Section -->
+  <section id="register" class="page">
+    <div class="container">
+      <h2>User Registration</h2>
+      <form id="registerForm" novalidate>
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required />
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="password" placeholder="Enter password" required />
+          <div id="strengthBar">
+            <div id="strength"></div>
+          </div>
+          <small class="error"></small>
+        </div>
+
+        <div class="form-group">
+          <label>Confirm Password</label>
+          <input type="password" id="confirmPassword" placeholder="Confirm password" required />
+          <small class="error"></small>
+        </div>
+
+        <button type="submit">Register</button>
+      </form>
+
+      <div id="successMessage" class="hidden">
+        🎉 Registration successful! Welcome to Cognifyz.
+      </div>
+    </div>
+  </section>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+<script>
+  const colors = [
+    "linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%)",
+    "linear-gradient(135deg, #89f7fe 0%, #66a6ff 100%)",
+    "linear-gradient(135deg, #fddb92 0%, #d1fdff 100%)",
+  ];
+  let i = 0;
+  setInterval(() => {
+    document.body.style.background = colors[i % colors.length];
+    i++;
+  }, 7000);
+</script>

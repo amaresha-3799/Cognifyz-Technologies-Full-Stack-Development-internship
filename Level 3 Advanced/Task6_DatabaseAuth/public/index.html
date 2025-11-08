@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 6 – Database & Auth | Cognifyz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>User Authentication</h1>
+
+    <div class="tabs">
+      <button id="showRegister" class="active">Register</button>
+      <button id="showLogin">Login</button>
+    </div>
+
+    <!-- Register -->
+    <form id="registerForm">
+      <input type="text" id="regName" placeholder="Name" required />
+      <input type="email" id="regEmail" placeholder="Email" required />
+      <input type="password" id="regPassword" placeholder="Password" required />
+      <button type="submit">Register</button>
+    </form>
+
+    <!-- Login -->
+    <form id="loginForm" class="hidden">
+      <input type="email" id="logEmail" placeholder="Email" required />
+      <input type="password" id="logPassword" placeholder="Password" required />
+      <button type="submit">Login</button>
+    </form>
+
+    <div id="messageBox"></div>
+    <div id="profile" class="hidden"></div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

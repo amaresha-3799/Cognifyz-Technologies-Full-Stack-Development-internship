@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Task 7 – Weather App | Cognifyz</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🌦️ Live Weather Finder</h1>
+    <input type="text" id="cityInput" placeholder="Enter city name..." />
+    <button id="getWeatherBtn">Get Weather</button>
+
+    <div id="weatherBox" class="hidden">
+      <h2 id="cityName"></h2>
+      <img id="weatherIcon" alt="weather icon" />
+      <p id="description"></p>
+      <p id="temp"></p>
+      <p id="humidity"></p>
+    </div>
+
+    <div id="errorBox"></div>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
